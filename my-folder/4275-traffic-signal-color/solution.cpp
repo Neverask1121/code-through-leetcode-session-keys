@@ -1,10 +1,15 @@
 class Solution {
 public:
     string trafficSignal(int timer) {
-        int sem=timer;
-        if(sem==0) return "Green";
-        if(sem==30) return "Orange";
-        if(sem>30&&sem<=90)return "Red";
+        if(timer==0){
+            return "Green";
+        }
+        else if(timer==30){
+            return "Orange";
+        }
+        else if(timer > 30 && timer <= 90){
+            return "Red";
+        }
         return "Invalid";
     }
 };
